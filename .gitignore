@@ -1,0 +1,15 @@
+#Ignore Python build files
+pycache/
+*.py[cod]
+*$py.class
+#Ignore Virtual Environments
+venv/
+env/
+.env
+#CRITICAL: Ignore all Data/Financial Files
+*.csv
+*.xls
+*.xlsx
+*.ods
+#Ignore Streamlit local storage
+.streamlit/secrets.toml
